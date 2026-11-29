@@ -1,5 +1,3 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Banner Binário" width="100%">
+  <img src="./assets/banner-texto.svg" alt="Banner Binário com Título" width="100%">
 </p>
-
-<!-- O restante do seu texto, links ou ícones abaixo -->
